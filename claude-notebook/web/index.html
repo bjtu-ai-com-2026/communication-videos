@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>一条消息有多重？ · 笔记本完整版</title>
+<style>
+  @font-face { font-family: 'NotoSansSC'; src: url('fonts/NotoSansSC-VF.ttf'); font-weight: 100 900; }
+  @font-face { font-family: 'NotoSerifSC'; src: url('fonts/NotoSerifSC-VF.ttf'); font-weight: 200 900; }
+  @font-face { font-family: 'Kai'; src: local('KaiTi'), local('STKaiti'); }
+  html, body { margin: 0; background: #111; color: #ddd; font-family: 'NotoSansSC', sans-serif; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas { width: min(100vw, 177.78vh); height: auto; aspect-ratio: 16/9; display: block; }
+  body.render canvas { width: 1920px; height: 1080px; }
+  #ui { position: fixed; left: 0; right: 0; bottom: 0; padding: 8px 14px; background: rgba(0,0,0,.6); display: flex; gap: 10px; align-items: center; font-size: 13px; }
+  body.render #ui { display: none; }
+  #scrub { flex: 1; }
+  button { background: #333; color: #eee; border: 1px solid #555; padding: 4px 10px; border-radius: 4px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="c" width="1920" height="1080"></canvas></div>
+<div id="ui">
+  <button id="play">▶ 播放</button>
+  <input id="scrub" type="range" min="0" max="1000" value="0" step="0.01" />
+  <span id="time">0.00</span>
+</div>
+<audio id="audio" preload="auto"></audio>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

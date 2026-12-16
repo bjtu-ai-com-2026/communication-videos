@@ -1,0 +1,14 @@
+[
+  {
+    "name": "astra-duck-radio.mp4",
+    "bytes": 59224546,
+    "sha256": "29e3d7e4b157b2220f3268b2cde0e1120a743e1d14d8b399be5ce4e0a1718ab2",
+    "download": "https://github.com/bjtu-ai-com-2026/communication-videos/releases/download/v1.0.0/astra-duck-radio.mp4"
+  },
+  {
+    "name": "claude-notebook-full.mp4",
+    "bytes": 113443067,
+    "sha256": "f1c2e50de116ea0e689ca95ecc9549c6fa9429a2f61990fa99a697557c2e660c",
+    "download": "https://github.com/bjtu-ai-com-2026/communication-videos/releases/download/v1.0.0/claude-notebook-full.mp4"
+  }
+]
